@@ -69,8 +69,8 @@ AI assistants are part of my daily engineering workflow. They speed up diagnosis
 |---|---|---|
 | **Pet food barcode lookup** | Production service for Hong Kong that turns a barcode into product details, nutrition and local prices. Client work, so the source is private. | Python, PostgreSQL, Redis, Pinecone, Gemini, GitHub Actions, Google Cloud |
 | **[ElectroBallot](https://electroballot.com)** | Multi-tenant SaaS voting platform with M-Pesa and card billing, role-based access and an append-only audit log. | Node.js/TypeScript, React, PostgreSQL, AWS |
-| **[VenturaSNAP](https://github.com/evans-manyala/venturasnap)** | Native macOS app for screenshot capture, annotation, redaction and recording. | Swift, built with ChatGPT Codex |
-| **[VenturaFetch](https://github.com/evans-manyala/venturafetch)** | Native macOS download manager with parallel transfers, resume, scheduling and checksum verification. | Swift, built with ChatGPT Codex |
+| **[VenturaSNAP](https://github.com/evans-manyala/venturasnap)** | Native macOS app for screenshot capture, annotation, redaction and recording. | Swift, built with Codex |
+| **[VenturaFetch](https://github.com/evans-manyala/venturafetch)** | Native macOS download manager with parallel transfers, resume, scheduling and checksum verification. | Swift, built with Codex |
 | **[canon-mf8200c-usb](https://github.com/evans-manyala/canon-mf8200c-usb)** | Setup helper that installs Canon's original driver on macOS after verifying the installer's checksum and signature. It is a setup helper, not a reimplemented driver. | Shell, macOS |
 
 ## Experience
