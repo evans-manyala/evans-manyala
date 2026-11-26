@@ -79,7 +79,7 @@ AI assistants are part of my daily engineering workflow. They speed up diagnosis
 - **DevOps Engineer**, Lori Systems (Aug 2019 – Sep 2025). IT Manager 2019–2020, DevOps Engineer 2021–2025.
 - **IT Manager, then DevOps Engineer**, Ponea Health (2021–2023, part-time contract)
 - **Project Placement Lead**, ALX Software Engineering placement project (Sep – Dec 2024). Led five developers.
-- Earlier: systems, network and ICT roles from 2006, and IT lecturer teaching CompTIA A+ and Network+.
+- Earlier: Systems, Network and ICT roles from 2006, and IT lecturer teaching CompTIA A+ and Network+.
 
 Full detail on [LinkedIn](https://linkedin.com/in/evans-manyala).
 
