@@ -23,7 +23,7 @@ I like making systems cheaper, simpler and safer. At each of my last three emplo
 | **Platform and CI/CD** | Pipelines with GitHub Actions and Jenkins (50 at Lori Systems, 24 at Ponea Health), containers on Kubernetes, infrastructure as code with Terraform, automated scanning for vulnerabilities and leaked secrets |
 | **Cloud cost** | AWS from ~$12k to ~$5k a month at Lori Systems, ~$10k to ~$4k at Ponea Health, and Google Cloud from ~$1,000 to ~$300 at Diamond Digital Marketing |
 | **Backend** | Python (Flask), Node.js/TypeScript, PostgreSQL, Redis, REST and GraphQL |
-| **IT operations** | Google Workspace and Office 365, access control, vendors and hardware for 160+ people across five countries |
+| **IT operations** | Google Workspace and Office 365, IAM and RBAC Specialist, vendors and hardware for 160+ people across five countries |
 
 ## Currently
 
@@ -37,7 +37,7 @@ AI assistants are part of my daily engineering workflow. They speed up diagnosis
 
 - **Gemini:** day-to-day Google Cloud work; I also run it through Vertex AI in production.
 - **Claude:** cloud debugging and administration.
-- **Codex:** how I built my macOS tools in Swift.
+- **CodeX:** how I built my macOS tools in Swift.
 
 ## Languages and Tools
 
