@@ -37,7 +37,7 @@ AI assistants are part of my daily engineering workflow. They speed up diagnosis
 
 - **Gemini:** day-to-day Google Cloud work; I also run it through Vertex AI in production.
 - **Claude:** cloud debugging and administration.
-- **ChatGPT / Codex:** how I built my macOS tools in Swift.
+- **Codex:** how I built my macOS tools in Swift.
 
 ## Languages and Tools
 
