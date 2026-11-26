@@ -1,43 +1,34 @@
 <h1 align="center">Evans Manyala</h1>
-<p align="center"><b>DevOps / Platform Engineer</b> · Nairobi, Kenya (UTC+3) · Remote</p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/evans-manyala"><img src="https://img.shields.io/badge/LinkedIn-evans--manyala-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:evans.manyala@proton.me"><img src="https://img.shields.io/badge/Email-evans.manyala@proton.me-EA4335?logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.credly.com/users/evans-manyala"><img src="https://img.shields.io/badge/Credly-11%20Google%20Cloud%20badges-FF6B00?logo=credly&logoColor=white" alt="Credly"></a>
-  <img src="https://img.shields.io/badge/Open%20to-remote%20DevOps%20%7C%20SRE%20%7C%20Platform-2EA44F" alt="Open to work">
+  <strong>DevOps &amp; Platform Engineer</strong><br>
+  Cloud infrastructure · CI/CD · Cloud cost optimisation<br>
+  Nairobi, Kenya (UTC+3) · Open to fully remote DevOps, SRE and Platform Engineering roles
 </p>
 
----
+<p align="center">
+  <a href="https://linkedin.com/in/evans-manyala"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logoColor=white" alt="Connect on LinkedIn"></a>
+  <a href="mailto:evans.manyala@proton.me"><img src="https://img.shields.io/badge/Email-6D4AFF?style=flat-square&logo=protonmail&logoColor=white" alt="Email Evans"></a>
+  <a href="https://www.credly.com/users/evans-manyala"><img src="https://img.shields.io/badge/Credly-11%20Google%20Cloud%20skill%20badges-B94700?style=flat-square&logo=credly&logoColor=white" alt="Verify 11 Google Cloud skill badges on Credly"></a>
+</p>
 
-## About
+I build and operate containerised services on **AWS and Google Cloud**. I bring **15+ years in IT operations**, including **six years working with cloud infrastructure and software delivery**. My work spans provisioning with Terraform, deploying to Kubernetes, automating CI/CD and reducing the cost of running production services.
 
-I'm a platform engineer who came up through IT operations, so I'm as comfortable supporting people as I am running clusters. Over 15 years I've looked after infrastructure, hardware, licensing and access control, and for the last six I've built and run containerised services on **AWS** and **Google Cloud** with Linux, Terraform, Docker, Kubernetes and CI/CD.
-
-I like making systems cheaper, simpler and safer. At each of my last three employers I cut the monthly cloud bill by more than half.
 
 ## What I do
 
 | | |
 |---|---|
-| **Platform and CI/CD** | Pipelines with GitHub Actions and Jenkins (50 at Lori Systems, 24 at Ponea Health), containers on Kubernetes, infrastructure as code with Terraform, automated scanning for vulnerabilities and leaked secrets |
+| **Platform and CI/CD** | Pipelines with GitHub Actions and Jenkins, containers on Kubernetes, iaC with Terraform |
 | **Cloud cost** | AWS from ~$12k to ~$5k a month at Lori Systems, ~$10k to ~$4k at Ponea Health, and Google Cloud from ~$1,000 to ~$300 at Diamond Digital Marketing |
-| **Backend** | Python (Flask), Node.js/TypeScript, PostgreSQL, Redis, REST and GraphQL |
-| **IT operations** | Google Workspace and Office 365, IAM and RBAC Specialist, vendors and hardware for 160+ people across five countries |
+| **Backend** | Python (Flask), Node.js Express, TypeScript, PostgreSQL, Redis, REST and GraphQL |
+| **IT operations** | Google Workspace/Office 365 ecosystem, IAM & RBAC Specialist, hardware/software & network mgt & vendor mgt for 160+ people across five countries |
 
 ## Currently
 
-- **Software Engineer at Diamond Digital Marketing** (Sep 2025 – present, remote from Nairobi). I'm the sole engineer on a production barcode-lookup service for Hong Kong: Python API, PostgreSQL evidence ledger, Redis and Pinecone caches, Gemini on Vertex AI, deployed to Google Cloud with GitHub Actions.
-- Building native macOS tools in Swift with ChatGPT Codex.
-- Looking for a **fully remote DevOps, SRE or Platform Engineering** role.
-
-## Working with AI
-
-AI assistants are part of my daily engineering workflow. They speed up diagnosis and first drafts, and I test and own what ships.
-
-- **Gemini:** day-to-day Google Cloud work; I also run it through Vertex AI in production.
-- **Claude:** cloud debugging and administration.
-- **CodeX:** how I built my macOS tools in Swift.
+- **Software Engineer at Diamond Digital Marketing** (Sep 2025 – present, remote from Nairobi). I'm the sole engineer on a production barcode-lookup service for Hong Kong: Python API, PostgreSQL evidence ledger, Redis and Pinecone caches, Gemini on Vertex AI, deployed to GCP with GitHub Actions. Now building a new exciting Project for market trading.
+- Building native MAcOS tools in Swift.
+- Looking for a **Full or Part time remote DevOps, SRE or Platform Engineering** roles.
 
 ## Languages and Tools
 
@@ -69,25 +60,19 @@ AI assistants are part of my daily engineering workflow. They speed up diagnosis
 |---|---|---|
 | **Pet food barcode lookup** | Production service for Hong Kong that turns a barcode into product details, nutrition and local prices. Client work, so the source is private. | Python, PostgreSQL, Redis, Pinecone, Gemini, GitHub Actions, Google Cloud |
 | **[ElectroBallot](https://electroballot.com)** | Multi-tenant SaaS voting platform with M-Pesa and card billing, role-based access and an append-only audit log. | Node.js/TypeScript, React, PostgreSQL, AWS |
-| **[VenturaSNAP](https://github.com/evans-manyala/venturasnap)** | Native macOS app for screenshot capture, annotation, redaction and recording. | Swift, built with Codex |
-| **[VenturaFetch](https://github.com/evans-manyala/venturafetch)** | Native macOS download manager with parallel transfers, resume, scheduling and checksum verification. | Swift, built with Codex |
-| **[canon-mf8200c-usb](https://github.com/evans-manyala/canon-mf8200c-usb)** | Setup helper that installs Canon's original driver on macOS after verifying the installer's checksum and signature. It is a setup helper, not a reimplemented driver. | Shell, macOS |
+| **[VenturaSNAP](https://github.com/evans-manyala/venturasnap)** | Native macOS app for screenshot capture, annotation, redaction and recording. | Swift, MacOS |
+| **[VenturaFetch](https://github.com/evans-manyala/venturafetch)** | Native macOS download manager with parallel transfers, resume, scheduling and checksum verification. | Swift, MacOS|
+| **[canon-mf8200c-usb](https://github.com/evans-manyala/canon-mf8200c-usb)** | Setup helper that installs Canon's original driver on macOS after verifying the installer's checksum and signature. It is a setup helper, not a reimplemented driver. | Shell, MacOS |
 
 ## Experience
-
-- **Software Engineer**, Diamond Digital Marketing (Sep 2025 – present)
-- **DevOps Engineer**, Lori Systems (Aug 2019 – Sep 2025). IT Manager 2019–2020, DevOps Engineer 2021–2025.
-- **IT Manager, then DevOps Engineer**, Ponea Health (2021–2023, part-time contract)
-- **Project Placement Lead**, ALX Software Engineering placement project (Sep – Dec 2024). Led five developers.
-- Earlier: Systems, Network and ICT roles from 2006, and IT lecturer teaching CompTIA A+ and Network+.
 
 Full detail on [LinkedIn](https://linkedin.com/in/evans-manyala).
 
 ## Credentials
 
 - 11 Google Cloud skill badges, including Terraform on Google Cloud, DevOps workflows and Gemini on Vertex AI ([verify on Credly](https://www.credly.com/users/evans-manyala))
-- AWS Certified Cloud Practitioner (issued Aug 2022, expired Aug 2025)
-- ALX Software Engineering graduate · Udacity Cloud Developer · Diploma in IT, JKUAT
+- AWS Certified Cloud Practitioner
+- ALX Software Engineering graduate · Udacity Cloud Developer · Diploma in IT JKUAT, Bsc BBIT Strathmore University.
 
 ## My GitHub Stats
 
